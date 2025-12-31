@@ -1,0 +1,58 @@
+===============================================
+CAR RENTAL SYSTEM - COMPILATION AND RUN GUIDE
+===============================================
+
+PREREQUISITES:
+- Java JDK installed (javac and java commands available)
+- MySQL 8.0.x server running on localhost:3306
+- mysql-connector-j-8.0.33.jar file in the project root directory (DOWNLOADED)
+- Database user: root, Password: @Reddy01
+
+STEP 1: SETUP DATABASE (Run this first, only once)
+---------------------------------------------------
+The mysql-connector-j-8.0.33.jar file is already in the project root directory.
+
+Open Command Prompt or PowerShell in the project directory (C:\Desktop\car_rental).
+
+Compile Setup.java:
+    javac -cp ".;mysql-connector-j-8.0.33.jar" Setup.java
+
+Run Setup.java to create database and tables:
+    java -cp ".;mysql-connector-j-8.0.33.jar" Setup
+
+Expected output: "Database setup completed successfully!"
+
+
+STEP 2: COMPILE MAIN APPLICATION
+---------------------------------
+Compile Main.java:
+    javac -cp ".;mysql-connector-j-8.0.33.jar" Main.java
+
+If compilation is successful, you should see .class files created.
+
+
+STEP 3: RUN THE APPLICATION
+----------------------------
+Run the application:
+    java -cp ".;mysql-connector-j-8.0.33.jar" Main
+
+The login window should appear.
+
+
+IMPORTANT NOTES:
+----------------
+1. The exact JAR filename is: mysql-connector-j-8.0.33.jar (already downloaded)
+2. Use semicolon (;) as classpath separator on Windows.
+3. The period (.) in the classpath refers to the current directory.
+4. Default admin credentials: licence="admin", password="admin"
+5. Make sure MySQL server is running before executing the application.
+6. If the JAR file is missing, it will be automatically downloaded from Maven Central.
+
+
+TROUBLESHOOTING:
+----------------
+- If you get "ClassNotFoundException": The JAR file mysql-connector-j-8.0.33.jar should be in the project root.
+- If you get SQL connection errors: Verify MySQL is running and credentials are correct.
+- If you get "Access denied": Check MySQL root password is @Reddy01
+- The ClassNotFoundException error has been FIXED by downloading the required JAR file.
+
